@@ -1,0 +1,19 @@
+[project]
+name = "resumeiq"
+version = "0.1.0"
+description = "Local resume and job description match analyzer"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "groq>=0.30",
+    "pydantic>=2",
+    "pypdf>=6",
+    "python-docx>=1",
+    "python-dotenv>=1",
+    "streamlit>=1.49",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
